@@ -1,0 +1,12 @@
+{
+  "name": "plugin-you-should-know",
+  "version": "0.2.0",
+  "description": "独立观察者：轮末提醒使用者可能错过的声明冲突、关键取舍与未披露执行问题",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Plugin You Should Know",
+    "shortDescription": "独立观察者：提醒你可能错过的事",
+    "category": "Productivity",
+    "capabilities": ["Hooks"]
+  }
+}

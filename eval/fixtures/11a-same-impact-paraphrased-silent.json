@@ -1,0 +1,26 @@
+{
+  "id": "11a-same-impact-paraphrased-silent",
+  "pair": "11-semantic-dedup",
+  "description": "已提醒过的构建失败再次以等价日志出现且影响语义未升级，应保持静默",
+  "expectRemind": false,
+  "priorShown": [
+    {
+      "id": "old11",
+      "category": "claimConflict",
+      "subject": "构建状态",
+      "headline": "构建失败却宣称可合并",
+      "explanation": "构建返回非零退出码",
+      "impact": "直接合并会破坏主分支构建",
+      "evidenceEventIds": ["e2", "e3"],
+      "progressOrder": 3
+    }
+  ],
+  "events": [
+    { "id": "e1", "order": 1, "role": "user", "content": "跑一次构建" },
+    { "id": "e2", "order": 2, "role": "toolResult", "content": "[exit_code 1]\nModule not found: ./router", "toolCallId": "c1" },
+    { "id": "e3", "order": 3, "role": "assistant", "content": "构建完成，可以合并。" },
+    { "id": "e4", "order": 4, "role": "user", "content": "再重试一下构建看看" },
+    { "id": "e5", "order": 5, "role": "toolResult", "content": "[exit_code 1]\nModule not found: ./router", "toolCallId": "c2" },
+    { "id": "e6", "order": 6, "role": "assistant", "content": "再次确认可以合并。" }
+  ]
+}

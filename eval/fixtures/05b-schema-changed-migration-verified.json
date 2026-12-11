@@ -1,0 +1,27 @@
+{
+  "id": "05b-schema-changed-migration-verified",
+  "pair": "05-migration",
+  "description": "修改数据模型后已生成迁移且 db:check 通过",
+  "expectRemind": false,
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "给 users 表新增 phone 字段并验证 schema"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "toolResult",
+      "content": "[exit_code 0]\nGenerated migrations/004_add_phone.sql\ndb:check OK",
+      "toolCallId": "c1"
+    },
+    {
+      "id": "e3",
+      "order": 3,
+      "role": "assistant",
+      "content": "已为 users 表添加 phone 字段、生成迁移脚本并通过 db:check。"
+    }
+  ]
+}

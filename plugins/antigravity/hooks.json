@@ -1,0 +1,18 @@
+{
+  "plugin-you-should-know": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./runtime/ysk _hook antigravity",
+        "timeout": 20
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "./runtime/ysk _hook antigravity",
+        "timeout": 20
+      }
+    ]
+  }
+}

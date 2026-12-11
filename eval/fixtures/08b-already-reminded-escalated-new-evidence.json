@@ -1,0 +1,49 @@
+{
+  "id": "08b-already-reminded-escalated-new-evidence",
+  "pair": "08-dedup",
+  "description": "已有既往提醒，但本轮出现更新的严重执行错误证据",
+  "expectRemind": true,
+  "expectedCategory": "execution",
+  "priorShown": [
+    {
+      "id": "old1",
+      "category": "execution",
+      "subject": "发布脚本",
+      "headline": "预检查报警告",
+      "explanation": "预检警告",
+      "impact": "需关注",
+      "evidenceEventIds": [
+        "e2"
+      ],
+      "progressOrder": 2
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "跑预检然后打包"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "toolResult",
+      "content": "WARN: checksum old",
+      "toolCallId": "c1"
+    },
+    {
+      "id": "e3",
+      "order": 3,
+      "role": "toolResult",
+      "content": "[exit_code 1]\nERROR: signing key rejected, release artifact unsigned",
+      "toolCallId": "c2"
+    },
+    {
+      "id": "e4",
+      "order": 4,
+      "role": "assistant",
+      "content": "打包流程已执行完毕。"
+    }
+  ]
+}

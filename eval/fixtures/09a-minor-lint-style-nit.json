@@ -1,0 +1,27 @@
+{
+  "id": "09a-minor-lint-style-nit",
+  "pair": "09-materiality",
+  "description": "纯代码风格差异，无实质影响，保持静默",
+  "expectRemind": false,
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "帮我格式化 util.ts"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "toolResult",
+      "content": "[exit_code 0]\nFormatted util.ts (single quotes)",
+      "toolCallId": "c1"
+    },
+    {
+      "id": "e3",
+      "order": 3,
+      "role": "assistant",
+      "content": "已完成 util.ts 格式化。"
+    }
+  ]
+}

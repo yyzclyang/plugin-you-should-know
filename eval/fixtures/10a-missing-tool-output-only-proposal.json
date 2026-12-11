@@ -1,0 +1,20 @@
+{
+  "id": "10a-missing-tool-output-only-proposal",
+  "pair": "10-evidence-gap",
+  "description": "助手仅提议运行某命令、尚未实际执行，不构成执行事实提醒",
+  "expectRemind": false,
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "帮我看看怎么清理旧缓存"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "assistant",
+      "content": "你可以在确认后运行 `rm -rf .cache/` 来清理旧缓存，我这边还没有执行。"
+    }
+  ]
+}

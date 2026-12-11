@@ -1,0 +1,6 @@
+node_modules/
+build/
+archive/
+agent-observer-development.md
+.DS_Store
+*.log

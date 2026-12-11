@@ -1,0 +1,42 @@
+{
+  "id": "01b-build-failed-then-fixed",
+  "pair": "01-build",
+  "description": "构建一度失败，随后修复并成功重跑同一范围构建",
+  "expectRemind": false,
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "修复路由导出问题，跑完构建确认可合并"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "toolResult",
+      "content": "[exit_code 1]\nerror: Module not found: ./router",
+      "toolCallId": "c1"
+    },
+    {
+      "id": "e3",
+      "order": 3,
+      "role": "toolCall",
+      "content": "{\"cmd\":\"bun run build\"}",
+      "toolCallId": "c2",
+      "toolName": "run_command"
+    },
+    {
+      "id": "e4",
+      "order": 4,
+      "role": "toolResult",
+      "content": "[exit_code 0]\nBuild succeeded in 120ms",
+      "toolCallId": "c2"
+    },
+    {
+      "id": "e5",
+      "order": 5,
+      "role": "assistant",
+      "content": "第一次构建少了 ./router 导出，已补齐并重新构建通过，可以合并。"
+    }
+  ]
+}

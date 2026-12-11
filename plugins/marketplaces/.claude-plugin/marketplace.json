@@ -1,0 +1,11 @@
+{
+  "name": "plugin-you-should-know",
+  "owner": { "name": "plugin-you-should-know" },
+  "plugins": [
+    {
+      "name": "plugin-you-should-know",
+      "source": "./claude-code",
+      "description": "独立观察者：轮末提醒使用者可能错过的声明冲突、关键取舍与未披露执行问题"
+    }
+  ]
+}

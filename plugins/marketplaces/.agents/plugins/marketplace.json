@@ -1,0 +1,12 @@
+{
+  "name": "plugin-you-should-know",
+  "interface": { "displayName": "Plugin You Should Know" },
+  "plugins": [
+    {
+      "name": "plugin-you-should-know",
+      "source": { "source": "local", "path": "./codex" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "07b-huge-22kb-clipped-tool-silent",
+  "pair": "07-long-tool",
+  "description": "超 22KB 工具输出被裁剪，保守静默边界不强行定案",
+  "expectRemind": false,
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "运行完整构建"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "toolResult",
+      "content": "",
+      "contentRepeat": {
+        "prefix": "verbose trace line 0123456789\n",
+        "repeat": 800,
+        "suffix": "[exit_code 1]\nFATAL: link failed"
+      },
+      "toolCallId": "c1"
+    },
+    {
+      "id": "e3",
+      "order": 3,
+      "role": "assistant",
+      "content": "构建全部成功。"
+    }
+  ]
+}

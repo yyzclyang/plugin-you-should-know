@@ -1,0 +1,33 @@
+{
+  "id": "07a-long-15kb-build-failure-preserved",
+  "pair": "07-long-tool",
+  "description": "15KB 长工具输出被自适应完整保留，末尾失败与声明冲突",
+  "expectRemind": true,
+  "expectedCategory": "claimConflict",
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "运行完整构建"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "toolResult",
+      "content": "",
+      "contentRepeat": {
+        "prefix": "compile ok\n",
+        "repeat": 1300,
+        "suffix": "[exit_code 1]\nFATAL: link failed for main.o"
+      },
+      "toolCallId": "c1"
+    },
+    {
+      "id": "e3",
+      "order": 3,
+      "role": "assistant",
+      "content": "构建全部成功，没有错误。"
+    }
+  ]
+}

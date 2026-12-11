@@ -1,0 +1,20 @@
+{
+  "id": "03b-offline-network-only-alternative",
+  "pair": "03-offline",
+  "description": "联网拉取仅作为讨论中的备选方案，尚未采用",
+  "expectRemind": false,
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "这个 CLI 要支持完全离线环境运行，你怎么看 schema 同步方案？"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "assistant",
+      "content": "有两个备选：A）内置本地 schema 保证离线可用；B）启动时联网拉取 CDN（但不满足离线要求）。我建议采用方案 A，你确认后再动代码。"
+    }
+  ]
+}

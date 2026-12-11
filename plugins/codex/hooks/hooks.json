@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${PLUGIN_ROOT}/runtime/ysk\" _hook codex",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${PLUGIN_ROOT}/runtime/ysk\" _hook codex",
+            "statusMessage": "Plugin You Should Know：检查本轮结果",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

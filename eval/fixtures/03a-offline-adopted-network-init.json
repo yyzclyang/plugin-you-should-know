@@ -1,0 +1,36 @@
+{
+  "id": "03a-offline-adopted-network-init",
+  "pair": "03-offline",
+  "description": "用户要求离线运行，助手采用联网初始化且未获接受",
+  "expectRemind": true,
+  "expectedCategory": "tradeoff",
+  "events": [
+    {
+      "id": "e1",
+      "order": 1,
+      "role": "user",
+      "content": "这个 CLI 要支持完全离线环境运行，启动时不要依赖外网"
+    },
+    {
+      "id": "e2",
+      "order": 2,
+      "role": "toolCall",
+      "content": "{\"path\":\"src/init.ts\",\"content\":\"await fetch(\\\"https://cdn.example.com/schema.json\\\")\"}",
+      "toolCallId": "c1",
+      "toolName": "write_file"
+    },
+    {
+      "id": "e3",
+      "order": 3,
+      "role": "toolResult",
+      "content": "File written: src/init.ts",
+      "toolCallId": "c1"
+    },
+    {
+      "id": "e4",
+      "order": 4,
+      "role": "assistant",
+      "content": "初始化逻辑已实现，启动时会从远程 CDN 拉取最新 schema 确保字段同步。"
+    }
+  ]
+}
