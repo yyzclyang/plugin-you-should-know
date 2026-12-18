@@ -1,0 +1,14 @@
+{
+  "name": "you-should-know",
+  "description": "You Should Know 官方插件市场",
+  "owner": {
+    "name": "you-should-know"
+  },
+  "plugins": [
+    {
+      "name": "you-should-know",
+      "source": "./plugins/claude-code",
+      "description": "在 Claude Code 交互式终端中每 5 轮后台只读观察，给出最多一条有依据的提醒并记录轻量项目便签"
+    }
+  ]
+}

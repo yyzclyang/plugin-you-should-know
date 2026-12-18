@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node / Bun
+node_modules/
+
+# Claude Code 
+plugins/claude-code/.claude-plugin/types/
+.claude/settings.local.json
+
+# 环境与临时文件
+.env
+.env.*
+*.log
+*.tmp
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo

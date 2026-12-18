@@ -1,0 +1,9 @@
+{
+  "name": "you-should-know",
+  "version": "0.1.0",
+  "description": "每 5 轮在后台通过只读会话分叉观察工作，最多给出一条有依据的提醒并维护跨端共享的轻量记忆",
+  "author": {
+    "name": "you-should-know"
+  },
+  "license": "MIT"
+}
